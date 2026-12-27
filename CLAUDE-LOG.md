@@ -19,7 +19,7 @@ Written by Claude from the working sessions of 26 and 27 December 2026. It is a 
 3. **Polish.** Fixed-length menu cards, smooth wavy lines, working brightness, burn-in protection, settings kept in flash, log of the last 50 shots.
 4. **Connection.** `src/link` (pretend Nextion and settings sync), `src/source.c` (machine or demo).
 5. **Simulated Gaggia.** `tools/gaggia` compiles the real firmware for the Mac with a simulated boiler, pump and switches.
-6. **Case.** Round 3D-printed case with magnets in `display-case/`, made with a Blender script. Not printed. Unknown whether the Gaggia's front is magnetic.
+6. **Case.** Round 3D-printed case with magnets in `display-case/`, made with a Blender script. Not printed. Unknown whether the Gaggia's front is magnetic. Print and assembly steps: [display-case/README.md](display-case/README.md).
 
 ## Bugs the simulation found, now fixed
 

@@ -8,7 +8,7 @@ A round touch display (Waveshare ESP32-S3-Touch-AMOLED-1.43) that replaces the N
 
 - [round-display/README.md](round-display/README.md): how to use it, how the code is organised, tests
 - [round-display/WIRING.md](round-display/WIRING.md): connecting it, step by step
-- [display-case](display-case): 3D-printed case, not printed yet
+- [display-case](display-case/README.md): 3D-printed magnetic case, how to print and assemble it. Not printed yet
 - [CLAUDE.md](CLAUDE.md) and [CLAUDE-LOG.md](CLAUDE-LOG.md): where things stand, for the next Claude session
 
 ## Start on another Mac
