@@ -1,0 +1,27 @@
+diff --git a/platformio.ini b/platformio.ini
+index c1e1757..9589cc0 100644
+--- a/platformio.ini
++++ b/platformio.ini
+@@ -78,6 +78,10 @@ build_flags =
+ [blackpill-core]
+ framework = arduino
+ platform = ststm32@15.6.0
++; 2.4.0 is no longer in the PlatformIO registry, so fetch the same version from its source
++platform_packages =
++	${env.platform_packages}
++	platformio/framework-arduinoststm32@https://github.com/stm32duino/Arduino_Core_STM32.git#2.4.0
+ board = blackpill_f411ce
+ extra_scripts =
+ 	pre:scripts/auto-version.py
+@@ -127,7 +131,10 @@ check_src_filters =
+ 
+ [env:test]
+ platform = native
+-build_flags = -std=gnu++17
++; the warning flag lets ArduinoFake compile with recent Apple clang
++build_flags =
++	-std=gnu++17
++	-Wno-missing-template-arg-list-after-template-kw
+ lib_deps =
+ 	mocks
+ 	ArduinoFake@^0.4.0

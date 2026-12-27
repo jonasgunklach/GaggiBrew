@@ -1,0 +1,11 @@
+.venv/
+.pio/
+.DS_Store
+# Other people's work, fetched by setup.sh
+/firmware-gen2/
+# Waveshare's original software, 16 MB
+/round-display/backup/
+# Its own project
+/drip-tray-concept/
+# Raw Claude recordings hold private data
+*.jsonl
